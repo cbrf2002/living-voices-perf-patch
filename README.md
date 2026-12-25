@@ -4,6 +4,18 @@ A standalone Meitou add-on for the **Living Voices 0.10.1** Windows Workshop bui
 
 The hotfix builds a temporary index of connected kinship groups once per inspector refresh. It then calls the original relationship resolver only for members of the relevant group and preserves the original result order. Existing character IDs, bonds, and save format 11 are preserved.
 
+## Profiler preview
+
+**Before the hotfix** — recurring frame-time stalls, with a displayed maximum of 494.56 ms.
+
+![Meitou profiler before the hotfix, showing repeated frame-time spikes](docs/profiler/before.png)
+
+**After the hotfix at 6×** — a displayed maximum of 46.76 ms in this profiler window.
+
+![Meitou profiler after the hotfix during the 6× playtest](docs/profiler/after.png)
+
+The two captures use different graph scales. See the [verification results](VERIFICATION.md) for the measured timings and compatibility tests.
+
 ## Build and verify
 
 This repository contains the source and tests. Use PowerShell 7 and .NET SDK 11.0.101 to build the local package. The build checks the exact Windows release assemblies for Meitou 0.49.1, Living Voices 0.10.1, and Fiefdom 1.0.2 from Workshop item `3843652260`.
@@ -27,4 +39,4 @@ Some Meitou 0.49.1 installs ship a settings schema marked 0.49.0. The launcher c
 
 Disable **Living Voices Performance Hotfix** in the launcher and restart Meitou. Keep **Living Voices** enabled. The original mod can load saves made with the add-on enabled. If prompted about the add-on, use the current mod list.
 
-See [Verification](VERIFICATION.md) for compatibility tests and in-game measurements. The implementation is based on the kinship code in the [Living Voices v0.10.1 source](https://github.com/teppuM/meitou-living-voices/tree/dd3f6ddc916e3164ab3f3372b480f9c426e310a5).
+The implementation is based on the kinship code in the [Living Voices v0.10.1 source](https://github.com/teppuM/meitou-living-voices/tree/dd3f6ddc916e3164ab3f3372b480f9c426e310a5).

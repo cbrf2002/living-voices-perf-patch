@@ -37,3 +37,19 @@ Headless Meitou runs used equivalent save copies and the same load order and set
 The indexed refresh reached a maximum of 5.91 ms in those samples, compared with 496.00 ms for the original. Both paths produced 30 relationship rows for the campaign. The indexed path evaluated 30 candidate pairs per refresh.
 
 A subsequent rendered playtest confirmed the add-on loaded through the normal launcher. All five 6× profiler samples reported **0.02 ms per simulation tick** for Living Voices. Living Voices appeared on four of 294 logged post-load spikes in the session, contributing 2.2–3.5 ms each time. In the earlier unpatched session it contributed 393.9–633.3 ms when named. These figures come from Meitou's thresholded spike log. Full-frame render percentiles and a paired rendered A/B trace are unavailable.
+
+## Profiler screenshots
+
+These screenshots show two in-game profiler windows from the same campaign. The camera, lighting, and graph scale differ. The maximum shown in each image applies to that profiler window.
+
+### Before the hotfix
+
+The profiler shows repeating frame-time spikes and displays a maximum of **494.56 ms**.
+
+![Meitou profiler before the hotfix, with repeated frame-time spikes](docs/profiler/before.png)
+
+### After the hotfix at 6×
+
+The profiler displays a maximum of **46.76 ms** in this window.
+
+![Meitou profiler after the hotfix during the 6× playtest](docs/profiler/after.png)
