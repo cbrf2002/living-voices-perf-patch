@@ -1,0 +1,15 @@
+/backups/
+/meitou-reference/
+/tooling/
+/upstream/
+/runs/
+/stage/
+**/bin/
+**/obj/
+*.dll
+*.pdb
+*.exe
+*.zip
+*.dat
+*.log
+*.save

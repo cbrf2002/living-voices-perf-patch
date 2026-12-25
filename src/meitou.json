@@ -1,0 +1,9 @@
+{
+  "id": "living_voices_perf",
+  "version": "1.0.0",
+  "apiVersion": 6,
+  "gameVersion": "=0.49.1",
+  "assemblies": ["LivingVoicesPerf.dll"],
+  "entry": "LivingVoicesPerf.PerformanceMod",
+  "dependencies": [{ "id": "living_voices", "version": "=0.10.1" }]
+}
