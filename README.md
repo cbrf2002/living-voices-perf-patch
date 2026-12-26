@@ -1,5 +1,7 @@
 # Living Voices Performance Hotfix
 
+> **Superseded by Living Voices 0.10.2.** The upstream release fixes the same long-game stutter by indexing kinship lookups by family group. If you use Living Voices 0.10.2 or later, disable **Living Voices Performance Hotfix** and keep **Living Voices** enabled. This add-on targets the Windows Workshop build of 0.10.1. [Upstream fix](https://github.com/teppuM/meitou-living-voices/commit/44c295aa4fa48a7763dc0363f409bd46436eff00)
+
 A standalone Meitou add-on for the **Living Voices 0.10.1** Windows Workshop build on **Meitou 0.49.1**. It speeds up the recurring kinship refresh in the Living Voices inspector. The add-on depends on [Living Voices](https://steamcommunity.com/sharedfiles/filedetails/?id=3853166507), which continues to handle dialogue, simulation, and save data.
 
 The hotfix builds a temporary index of connected kinship groups once per inspector refresh. It then calls the original relationship resolver only for members of the relevant group and preserves the original result order. Existing character IDs, bonds, and save format 11 are preserved.
